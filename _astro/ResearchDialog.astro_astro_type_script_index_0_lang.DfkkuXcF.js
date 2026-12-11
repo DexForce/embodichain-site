@@ -1,0 +1,1 @@
+import{t as e}from"./site-dialog.yegRFM_k.js";for(let t of document.querySelectorAll(`.research-dialog`))e(t);

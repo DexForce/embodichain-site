@@ -1,0 +1,1 @@
+function e(e){if(!e.querySelector(`source[src]`)){for(let t of e.querySelectorAll(`source[data-src]`))t.src=t.dataset.src;e.load()}}export{e as t};

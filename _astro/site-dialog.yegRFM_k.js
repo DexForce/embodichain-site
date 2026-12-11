@@ -1,0 +1,1 @@
+function e(e){e.addEventListener(`click`,t=>{if(t.target!==e)return;let{left:n,top:r,right:i,bottom:a}=e.getBoundingClientRect();(t.clientX<n||t.clientX>i||t.clientY<r||t.clientY>a)&&e.close()})}export{e as t};
